@@ -1,0 +1,16 @@
+{
+  "countries": [
+    {
+      "name": "País sin nombre",
+      "flag": "",
+      "capital": "N/A",
+      "population": "N/A",
+      "region": "N/A",
+      "subregion": "",
+      "timezones": "",
+      "latlng": [],
+      "id": "olp1U9gm85A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
